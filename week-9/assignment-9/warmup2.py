@@ -9,7 +9,4 @@ print("Name:", data["name"])
 
 print("Predicted age:", data["age"])
 
-try:
-    print("Birthday:", data["birthday"])
-except:
-    print("Birthday: not available")
+print(data.get("birthday", "Birthday: Not available"))
