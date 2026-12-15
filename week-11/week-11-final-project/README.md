@@ -28,3 +28,5 @@ The pie chart shows how the total population of Mexico, Canada, and the United S
 Takeaway: The United States has about 66% of the total population, Mexico about 26%, and Canada only about 8%.
 
 Why a pie chart: It's an easy way to show each country's share of a total.
+
+Video demo link: https://drive.google.com/file/d/1yoA4tEY5SLcx1yxdQMvFg-hLfVL3C5Lm/view?usp=drive_link 
